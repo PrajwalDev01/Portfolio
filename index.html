@@ -1,0 +1,1020 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Prajwal Yeshyagol - Java Full Stack Developer Portfolio. Specializing in enterprise Java architectures, Servlets, JSP, JDBC, SQL database design, and responsive web frontends."
+    />
+    <title>Prajwal Yeshyagol | Java Full Stack Developer</title>
+
+    <!-- Favicon -->
+    <link rel="icon" href="./logo.png" type="image/png" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- EmailJS SDK -->
+    <script
+      type="text/javascript"
+      src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"
+    ></script>
+    <script type="text/javascript">
+      (function () {
+        emailjs.init({
+          publicKey: "YOUR_EMAILJS_PUBLIC_KEY",
+        });
+      })();
+    </script>
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- Background Canvas for Interactive Particle Constellations -->
+    <canvas id="canvas-particles"></canvas>
+
+    <!-- Header / Navigation -->
+    <header class="navbar">
+      <div class="nav-container">
+        <a href="#" class="logo">
+          <img
+            src="./logo.png"
+            alt="Prajwal Yeshyagol Logo"
+            class="logo-icon"
+          />
+          Prajwal<span>.</span>
+        </a>
+
+        <nav class="nav-menu">
+          <a href="#about" class="nav-link">About</a>
+          <a href="#education" class="nav-link">Education</a>
+          <a href="#skills" class="nav-link">Skills</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#publications" class="nav-link">Publications</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a
+            href="./Prajwal_Resume  .pdf"
+            class="btn btn-outline"
+            download="Prajwal_Resume"
+            target="_blank"
+          >
+            Resume
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+          </a>
+          <button class="mobile-nav-toggle" aria-label="Toggle menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Drawer Navigation -->
+    <div class="mobile-drawer">
+      <nav class="mobile-nav-menu">
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#education" class="mobile-link">Education</a>
+        <a href="#skills" class="mobile-link">Skills</a>
+        <a href="#projects" class="mobile-link">Projects</a>
+        <a href="#publications" class="mobile-link">Publications</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+        <a
+          href="./Resume2 (1).pdf"
+          class="btn btn-outline"
+          download="Prajwal_Resume"
+          target="_blank"
+          style="margin-top: 1rem; width: 100%; text-align: center"
+          >Download Resume</a
+        >
+      </nav>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+      <!-- Hero Section -->
+      <section id="hero" class="section hero-section">
+        <div class="container hero-container">
+          <div class="hero-content">
+            <h1 class="hero-title">
+              Hi, I'm <span class="highlight">Prajwal</span><br />
+              <span id="typing-text"></span><span class="typing-cursor">|</span>
+            </h1>
+            <p class="hero-description">
+              Motivated Java Full Stack Developer with practical experience
+              building robust enterprise backends using Java, JEE, Servlets,
+              JSP, JDBC, and SQL databases. Passionate about engineering secure
+              MVC web applications, optimizing database structures, and
+              designing responsive front-end layouts.
+            </p>
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary">View Projects</a>
+              <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div id="hero-3d-container"></div>
+            <div class="image-wrapper">
+              <img
+                src="./img.jpeg"
+                alt="Prajwal Yeshyagol"
+                class="profile-img"
+              />
+              <div class="glow-ring"></div>
+            </div>
+          </div>
+        </div>
+        <div class="scroll-indicator">
+          <a href="#about" class="mouse-wrapper" aria-label="Scroll down">
+            <span class="mouse">
+              <span class="wheel"></span>
+            </span>
+          </a>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="section about-section reveal-element">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-subtitle">Biography</span>
+            <h2 class="section-title">About Me</h2>
+            <div class="section-underline"></div>
+          </div>
+          <div class="about-grid">
+            <div class="about-text">
+              <p class="paragraph">
+                I am a passionate
+                <strong>Java Full Stack Developer</strong> focusing on
+                enterprise server-side architectures (Java EE), relational
+                database management, and highly responsive client-side UIs. With
+                a solid foundation in Java development, MVC structures, and
+                object-oriented principles, I write clean, secure, and robust
+                code tailored for modern IT demands.
+              </p>
+              <p class="paragraph">
+                My full-stack experience ranges from engineering secure MVC
+                marketplaces using JDBC/MySQL to deploying real-time IoT
+                dashboard platforms. I specialize in bridging server-side Java
+                application layers with efficient database design and clean
+                frontend interfaces to deliver high-performance user
+                experiences.
+              </p>
+
+              <div class="personal-details">
+                <div class="detail-item">
+                  <span class="detail-label">Location</span>
+                  <span class="detail-value">Belagavi, Karnataka, India</span>
+                </div>
+                <div class="detail-item">
+                  <span class="detail-label">Email</span>
+                  <span class="detail-value"
+                    ><a href="mailto:prajwalyeshyagol@gmail.com"
+                      >prajwalyeshyagol@gmail.com</a
+                    ></span
+                  >
+                </div>
+                <div class="detail-item">
+                  <span class="detail-label">Profession</span>
+                  <span class="detail-value">Java Full Stack Developer</span>
+                </div>
+              </div>
+            </div>
+            <div class="about-stats">
+              <div class="stat-card">
+                <span class="stat-num">80.85%</span>
+                <span class="stat-label">B.E. Percentage</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">3+</span>
+                <span class="stat-label"> Projects</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">1</span>
+                <span class="stat-label">International Research Paper</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Education Section -->
+      <section id="education" class="section education-section reveal-element">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-subtitle">Academic Credentials</span>
+            <h2 class="section-title">Education</h2>
+            <div class="section-underline"></div>
+          </div>
+          <div class="timeline">
+            <!-- BE -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-date">2022 - 2026</div>
+              <div class="timeline-card">
+                <h3 class="timeline-title">Bachelor of Engineering</h3>
+                <h4 class="timeline-subtitle">
+                  Electronics and Communication Engineering
+                </h4>
+                <p class="timeline-institution">
+                  Hirasugar Institute of Technology, Nidasoshi
+                </p>
+                <div class="timeline-meta-container">
+                  <span class="timeline-meta">Grade Point: 8.5 CGPA</span>
+                  <span class="timeline-meta percent-meta"
+                    >Equivalent Percentage: 80.85%</span
+                  >
+                </div>
+                <p class="timeline-desc">
+                  Fostered analytical engineering concepts, algorithm design,
+                  computing systems, and data networks. Actively pursued
+                  programming specializations in advanced Java paradigms,
+                  relational databases, and IoT telemetry architectures.
+                </p>
+              </div>
+            </div>
+
+            <!-- PUC -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-date">Completed: July 2021</div>
+              <div class="timeline-card">
+                <h3 class="timeline-title">Pre-University Course (PCMB)</h3>
+                <h4 class="timeline-subtitle">
+                  Science Discipline (Physics, Chemistry, Mathematics, Biology)
+                </h4>
+                <p class="timeline-institution">
+                  SNJPSNMS INDP PU College, Nidasoshi
+                </p>
+                <div class="timeline-meta-container">
+                  <span class="timeline-meta">Percentage: 69.00%</span>
+                </div>
+                <p class="timeline-desc">
+                  Acquired core principles in advanced mathematics, logical flow
+                  analysis, and computational chemistry.
+                </p>
+              </div>
+            </div>
+
+            <!-- SSLC -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-date">Completed: April 2019</div>
+              <div class="timeline-card">
+                <h3 class="timeline-title">
+                  Secondary School Leaving Certificate (SSLC)
+                </h3>
+                <h4 class="timeline-subtitle">High School Curriculum</h4>
+                <p class="timeline-institution">L K Khot High School, Hebbal</p>
+                <div class="timeline-meta-container">
+                  <span class="timeline-meta">Percentage: 73.00%</span>
+                </div>
+                <p class="timeline-desc">
+                  Graduated with an emphasis on basic sciences, algorithms, and
+                  quantitative logic, spark-plugging interest in computing
+                  technologies.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section id="skills" class="section skills-section reveal-element">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-subtitle">Proficiencies</span>
+            <h2 class="section-title">Skills & Experience</h2>
+            <div class="section-underline"></div>
+          </div>
+
+          <div class="skills-grid">
+            <!-- Programming & Web -->
+            <div class="skills-card">
+              <h3 class="skills-category-title">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="category-icon"
+                >
+                  <polyline points="16 18 22 12 16 6" />
+                  <polyline points="8 6 2 12 8 18" />
+                </svg>
+                Languages & Frontend
+              </h3>
+              <div class="badge-group">
+                <span class="skill-tag">Java (Advanced)</span>
+                <span class="skill-tag">JavaScript (Intermediate)</span>
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">HTML5 & CSS3 (Intermediate)</span>
+                <span class="skill-tag">C Programming</span>
+              </div>
+            </div>
+
+            <!-- DB & Hardware Tools -->
+            <div class="skills-card">
+              <h3 class="skills-category-title">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="category-icon"
+                >
+                  <ellipse cx="12" cy="5" rx="9" ry="3" />
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+                  <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3" />
+                </svg>
+                Databases & Full Stack Frameworks
+              </h3>
+              <div class="badge-group">
+                <span class="skill-tag">MySQL /Oracle DB</span>
+                <span class="skill-tag">JDBC & Java EE (Servlets/JSP)</span>
+                <span class="skill-tag">VS Code & Eclipse IDE</span>
+                <span class="skill-tag">REST API / MVC Architecture</span>
+              </div>
+            </div>
+
+            <!-- RF & Electronics -->
+            <div class="skills-card">
+              <h3 class="skills-category-title">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="category-icon"
+                >
+                  <path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9" />
+                  <path d="M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5" />
+                  <circle cx="12" cy="12" r="2" />
+                  <path d="M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5" />
+                  <path d="M19.1 4.9C23 8.8 23 15.2 19.1 19.1" />
+                </svg>
+                IoT Telemetry & Embedded Systems
+              </h3>
+              <div class="badge-group">
+                <span class="skill-tag"
+                  >ESP32 & ADXL345 Acceleration Interfacing</span
+                >
+                <span class="skill-tag"
+                  >Blynk IoT Platform API Integration</span
+                >
+                <span class="skill-tag"
+                  >HFSS & CST Microwave Antenna Optimization</span
+                >
+              </div>
+            </div>
+
+            <!-- Soft Skills & Languages -->
+            <div class="skills-card">
+              <h3 class="skills-category-title">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="category-icon"
+                >
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                </svg>
+                Professional & Communication
+              </h3>
+              <div class="skill-group-mini">
+                <h4 class="mini-title">Soft Skills</h4>
+                <div class="badge-group">
+                  <span class="skill-tag">Effective Communication</span>
+                  <span class="skill-tag">Problem Solving</span>
+                  <span class="skill-tag">Time Management</span>
+                  <span class="skill-tag">Leadership</span>
+                  <span class="skill-tag">Team Collaboration</span>
+                </div>
+                <h4 class="mini-title" style="margin-top: 1rem">
+                  Languages Known
+                </h4>
+                <div class="badge-group">
+                  <span class="skill-tag lang-tag">English</span>
+                  <span class="skill-tag lang-tag">Hindi</span>
+                  <span class="skill-tag lang-tag">Kannada</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Learning Goals Box -->
+          <div class="goals-box reveal-element">
+            <h3 class="goals-title">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                style="color: var(--cyan)"
+              >
+                <polygon
+                  points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+                />
+              </svg>
+              Continuous Learning & Goals
+            </h3>
+            <div class="goals-grid">
+              <div class="goal-card">
+                <h4>Advanced Frontend</h4>
+                <p>
+                  Mastering React.js & Next.js to build static/dynamic reactive
+                  architectures.
+                </p>
+              </div>
+              <div class="goal-card">
+                <h4>Backend Frameworks</h4>
+                <p>
+                  Scaling server-side tools utilizing Node.js, Express, and
+                  RESTful principles.
+                </p>
+              </div>
+              <div class="goal-card">
+                <h4>AI Web Integration</h4>
+                <p>
+                  Embedding Gemini and other LLMs into standard web interfaces
+                  for smart features.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section id="projects" class="section projects-section reveal-element">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-subtitle">Portfolio</span>
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="section-underline"></div>
+          </div>
+
+          <!-- Filter Controls -->
+          <div class="filter-container">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="web">
+              Web Development
+            </button>
+            <button class="filter-btn" data-filter="hardware">
+              IoT & Hardware
+            </button>
+          </div>
+
+          <!-- Projects Grid -->
+          <div class="projects-grid">
+            <!-- Project 1: NovaMart -->
+            <div
+              class="project-card reveal-element"
+              data-category="web"
+              data-project-id="novamart"
+            >
+              <div class="project-cover">
+                <div class="project-overlay">
+                  <button class="btn btn-primary view-details-btn">
+                    View Details
+                  </button>
+                </div>
+                <div class="project-icon-placeholder">🛒</div>
+              </div>
+              <div class="project-info">
+                <span class="project-cat">Web Development</span>
+                <h3 class="project-title">NovaMart – Full-Stack E-Commerce</h3>
+                <p class="project-short-desc">
+                  A secure marketplace with Java EE, MVC structure, MySQL
+                  integration, BCrypt security, and dynamic session-based carts.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">Java EE</span>
+                  <span class="tag">Servlets</span>
+                  <span class="tag">JSP</span>
+                  <span class="tag">MySQL</span>
+                  <span class="tag">Tomcat</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 2: QuickBite -->
+            <div
+              class="project-card reveal-element"
+              data-category="web"
+              data-project-id="quickbite"
+            >
+              <div class="project-cover">
+                <div class="project-overlay">
+                  <button class="btn btn-primary view-details-btn">
+                    View Details
+                  </button>
+                </div>
+                <div class="project-icon-placeholder">🍔</div>
+              </div>
+              <div class="project-info">
+                <span class="project-cat">Web Development</span>
+                <h3 class="project-title">
+                  QuickBite – Frontend Restaurant App
+                </h3>
+                <p class="project-short-desc">
+                  A modern, responsive frontend landing and ordering website for
+                  a fast-casual dining experience, designed using HTML5 and
+                  CSS3.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">HTML5</span>
+                  <span class="tag">CSS3</span>
+                  <span class="tag">Responsive</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 3: IoT Fall Detection -->
+            <div
+              class="project-card reveal-element"
+              data-category="hardware"
+              data-project-id="falldetection"
+            >
+              <div class="project-cover">
+                <div class="project-overlay">
+                  <button class="btn btn-primary view-details-btn">
+                    View Details
+                  </button>
+                </div>
+                <div class="project-icon-placeholder">🚨</div>
+              </div>
+              <div class="project-info">
+                <span class="project-cat">IoT & Embedded</span>
+                <h3 class="project-title">
+                  IoT Fall Detection Wheelchair System
+                </h3>
+                <p class="project-short-desc">
+                  Real-time ESP32 & ADXL345 accelerometer fall monitoring
+                  system, reducing emergency response time by 60% with a
+                  3-channel alert pipeline.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">ESP32</span>
+                  <span class="tag">ADXL345</span>
+                  <span class="tag">Blynk IoT</span>
+                  <span class="tag">Arduino</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 4: Microstrip Antenna -->
+            <div
+              class="project-card reveal-element"
+              data-category="hardware"
+              data-project-id="antenna"
+            >
+              <div class="project-cover">
+                <div class="project-overlay">
+                  <button class="btn btn-primary view-details-btn">
+                    View Details
+                  </button>
+                </div>
+                <div class="project-icon-placeholder">📡</div>
+              </div>
+              <div class="project-info">
+                <span class="project-cat">RF & Electromagnetics</span>
+                <h3 class="project-title">
+                  Design of Dual-Band T-shaped, U-shaped and H-Shaped Microstrip
+                  Antennas for Wirless Applications
+                </h3>
+                <p class="project-short-desc">
+                  Dual-band WLAN T, H, U shapes microstrip antennas optimized
+                  for 2.4/5GHz, achieving 15% size reduction and 20% enhanced
+                  gain.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">HFSS</span>
+                  <span class="tag">CST Studio</span>
+                  <span class="tag">VNA Testing</span>
+                  <span class="tag">RF Design</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Research / Publications Section -->
+      <section
+        id="publications"
+        class="section publications-section reveal-element"
+      >
+        <div class="container">
+          <div class="section-header">
+            <span class="section-subtitle">Scholarly Contributions</span>
+            <h2 class="section-title">Publications & Research</h2>
+            <div class="section-underline"></div>
+          </div>
+
+          <div class="publication-wrapper">
+            <div class="publication-icon">
+              <svg
+                width="48"
+                height="48"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                style="color: var(--cyan)"
+              >
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                <path
+                  d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"
+                />
+              </svg>
+            </div>
+            <div class="publication-content">
+              <div class="pub-conference">
+                2026 International Conference on Computing Theory and Wireless
+                Communications (ICCTWC)
+              </div>
+              <h3 class="pub-title">
+                Design of Dual-Band T-Shaped, U-Shaped and H-Shaped Microstrip
+                Antennas for Wireless Applications
+              </h3>
+              <p class="pub-desc">
+                Research paper focused on dual-band antenna structures optimized
+                for 2.4 GHz and 5 GHz WLAN bands. Evaluated physical parameter
+                changes across three geometry shapes (T-shape, U-shape,
+                H-shape). Implemented impedance-matching mechanisms and
+                miniaturization layouts resulting in improved signal-to-noise
+                ratios and overall RF gain efficiency without expanding
+                substrate footprints.
+              </p>
+              <div class="pub-meta">
+                <span>Author: Prajwal Prashant Yeshyagol</span>
+                <span class="bullet">•</span>
+                <span>Presented: April 1-2, 2026</span>
+                <span class="bullet">•</span>
+                <span>Target: WLAN Applications (IEEE 802.11)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Certifications Section -->
+      <section
+        id="certifications"
+        class="section certifications-section reveal-element"
+      >
+        <div class="container">
+          <div class="section-header">
+            <span class="section-subtitle">Credentials</span>
+            <h2 class="section-title">Certifications</h2>
+            <div class="section-underline"></div>
+          </div>
+
+          <div class="certifications-grid">
+            <!-- Software Engineer Intern Cert -->
+            <div class="cert-card">
+              <div class="cert-logo">💼</div>
+              <div class="cert-info">
+                <h3 class="cert-title">Software Engineer Intern</h3>
+                <p class="cert-issuer">HackerRank</p>
+                <span class="cert-date">Issued June 2026</span>
+              </div>
+            </div>
+
+            <!-- Java Cert -->
+            <div class="cert-card">
+              <div class="cert-logo">🏆</div>
+              <div class="cert-info">
+                <h3 class="cert-title">Java Certification</h3>
+                <p class="cert-issuer">HackerRank</p>
+                <span class="cert-date">Issued June 2026</span>
+              </div>
+            </div>
+
+            <!-- Python Cert -->
+            <div class="cert-card">
+              <div class="cert-logo">🐍</div>
+              <div class="cert-info">
+                <h3 class="cert-title">Complete Python Programming</h3>
+                <p class="cert-issuer">Udemy</p>
+                <span class="cert-date">Professional Guide Certificate</span>
+              </div>
+            </div>
+
+            <!-- C Cert -->
+            <div class="cert-card">
+              <div class="cert-logo">💻</div>
+              <div class="cert-info">
+                <h3 class="cert-title">Programming in C</h3>
+                <p class="cert-issuer">Infosys Springboard</p>
+                <span class="cert-date">Completed Curriculum</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="section contact-section reveal-element">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-subtitle">Communication</span>
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="section-underline"></div>
+          </div>
+
+          <div class="contact-grid">
+            <!-- Contact Info -->
+            <div class="contact-info-panel">
+              <h3>Let's collaborate on Java Full Stack solutions.</h3>
+              <p class="contact-intro">
+                Feel free to reach out. I am actively seeking Java Full Stack
+                Developer opportunities to build high-performance web
+                applications.
+              </p>
+
+              <div class="contact-links">
+                <a
+                  href="mailto:prajwalyeshyagol@gmail.com"
+                  class="contact-item"
+                >
+                  <div class="contact-icon">
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    >
+                      <path
+                        d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                      />
+                      <polyline points="22,6 12,13 2,6" />
+                    </svg>
+                  </div>
+                  <div class="contact-text">
+                    <span class="label">Email</span>
+                    <span class="val">prajwalyeshyagol@gmail.com</span>
+                  </div>
+                </a>
+
+                <a href="tel:8971400340" class="contact-item">
+                  <div class="contact-icon">
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    >
+                      <path
+                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                      />
+                    </svg>
+                  </div>
+                  <div class="contact-text">
+                    <span class="label">Phone</span>
+                    <span class="val">+91 8971400340</span>
+                  </div>
+                </a>
+
+                <div class="contact-item">
+                  <div class="contact-icon">
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    >
+                      <path
+                        d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"
+                      />
+                      <circle cx="12" cy="10" r="3" />
+                    </svg>
+                  </div>
+                  <div class="contact-text">
+                    <span class="label">Location</span>
+                    <span class="val">Belagavi, Karnataka - 590001</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Social Network Links -->
+              <div class="social-wrapper">
+                <h4>Connect with me</h4>
+                <div class="social-icons">
+                  <a
+                    href="https://github.com/PrajwalDev01"
+                    target="_blank"
+                    aria-label="GitHub"
+                    class="social-btn"
+                  >
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"
+                      />
+                    </svg>
+                  </a>
+                  <a
+                    href="https://www.linkedin.com/in/prajwal-yeshyagol-7621042bb/"
+                    target="_blank"
+                    aria-label="LinkedIn"
+                    class="social-btn"
+                  >
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+                      />
+                      <rect x="2" y="9" width="4" height="12" />
+                      <circle cx="4" cy="4" r="2" />
+                    </svg>
+                  </a>
+                  <a
+                    href="https://www.instagram.com/__prajwal_y?igsh=MWoxbjZ6cWd5d2hicA=="
+                    target="_blank"
+                    aria-label="Instagram"
+                    class="social-btn"
+                  >
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                      <path
+                        d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"
+                      />
+                      <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form-panel">
+              <form id="contact-form" autocomplete="off">
+                <div class="form-group">
+                  <label for="form-name">Name</label>
+                  <input
+                    type="text"
+                    id="form-name"
+                    placeholder="name"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="form-email">Email</label>
+                  <input
+                    type="email"
+                    id="form-email"
+                    placeholder="ex:prajwal@example.com"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="form-message">Message</label>
+                  <textarea
+                    id="form-message"
+                    rows="5"
+                    placeholder="Let's build something awesome..."
+                    required
+                  ></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary w-full">
+                  Send Message
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-container">
+        <p class="copyright">
+          &copy; 2026 Prajwal Yeshyagol. All Rights Reserved.
+        </p>
+        <div class="footer-socials">
+          <a href="https://github.com/PrajwalDev01" target="_blank">GitHub</a>
+          <a
+            href="https://www.linkedin.com/in/prajwal-yeshyagol-7621042bb/"
+            target="_blank"
+            >LinkedIn</a
+          >
+          <a
+            href="https://www.instagram.com/__prajwal_y?igsh=MWoxbjZ6cWd5d2hicA=="
+            target="_blank"
+            >Instagram</a
+          >
+        </div>
+      </div>
+    </footer>
+
+    <!-- Interactive Details Modal -->
+    <div id="project-modal" class="modal">
+      <div class="modal-content glass-panel">
+        <button class="modal-close" aria-label="Close modal">&times;</button>
+        <div id="modal-details">
+          <!-- Injected dynamically via script.js -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Contact Form Success Alert Modal -->
+    <div id="success-modal" class="modal">
+      <div class="modal-content alert-panel glass-panel">
+        <div class="alert-icon">✓</div>
+        <h3>Message Sent!</h3>
+        <p>
+          Thank you for reaching out. I'll get back to you as soon as possible.
+        </p>
+        <button class="btn btn-primary" id="close-success-btn">Close</button>
+      </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>
